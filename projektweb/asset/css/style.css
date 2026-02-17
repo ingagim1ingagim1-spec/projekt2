@@ -1,0 +1,147 @@
+@import url("https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Dancing+Script:wght@400..700&family=Indie+Flower&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+p {
+  font-family: "Montserrat", sans-serif;
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+h1 {
+  text-transform: uppercase;
+  font-size: 8.125rem;
+  line-height: 0.8;
+  font-weight: 700;
+  margin: 20px 0 0;
+}
+
+h2 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 3.4375rem;
+  line-height: 1.1;
+}
+
+h3 {
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 1.375rem;
+  margin: 0 1px 30 0;
+}
+
+.author {
+  display: inline-block !important;
+}
+
+.container {
+  width: 1140px;
+  margin: 0 auto;
+}
+
+.btn {
+  border-radius: 25px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  background-image: none;
+  font-weight: 700;
+  border-style: solid;
+  margin: 32px auto 0 0;
+  padding: 16px 46px 17px 45px;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.card {
+  border-radius: 20px;
+  color: #111;
+  background-color: #fff;
+  box-shadow: 5px 5px 20px 0px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+}
+.card .thumbnail {
+  width: 100%;
+  height: 230px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+header {
+  height: 80px;
+  background-color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+header nav {
+  width: 50%;
+}
+header ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header a {
+  color: #111;
+  text-decoration: none;
+  transition: all 3s ease-in-out;
+}
+header a:hover {
+  text-decoration: underline;
+}
+
+main {
+  width: 100%;
+  height: calc(100vh - 80px);
+  background-image: url("../image/bgfillim.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+main .container {
+  height: calc(100vh - 80px);
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+main .intro {
+  width: 60%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+}
+main .intro span {
+  display: block;
+}
+main .intro a {
+  display: block;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  margin: 22px 0 0;
+}
+main .intro .title {
+  grid-column: 1/4;
+  margin-bottom: 80px;
+}
+main .intro .title span:nth-child(1) {
+  text-transform: uppercase;
+  letter-spacing: 12px;
+  font-size: 1.875rem;
+  font-weight: 400;
+  margin: 0 auto 0 0;
+}
+main .intro .callus a {
+  display: inline-block;
+  margin-bottom: 20px;
+  text-decoration: none;
+  border-bottom: 1px solid #f1952d;
+  transition: all 0.3s ease-in-out;
+}
+main .intro .callus a:hover {
+  border-bottom: solid #111;
+}/*# sourceMappingURL=style.css.map */

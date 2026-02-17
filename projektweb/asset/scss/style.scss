@@ -1,0 +1,541 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Dancing+Script:wght@400..700&family=Indie+Flower&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+@import 'variables';
+@import 'base';
+@import 'mixins';
+
+
+//header
+header {
+    
+    height: 80px;
+    background-color: $bwhite;
+    @include flexSbAc;
+   
+
+         //keto nder pasi po perserite i vendosim ne nje MIXINS.scss
+    .container { 
+         
+        // @include flexSbAc;
+        @include flexSbAc();
+        padding: 0 20px;
+         
+        }
+    
+    img {
+
+    }
+    nav {
+        width: 50%;
+    }
+    ul {
+        list-style-type: none;
+        @include flexSbAc(); // Kjo "thërret" rregullat nga mixins.scss
+
+    }
+
+    li {
+
+
+    }
+    a {
+        color: $black;
+        text-decoration: none;
+        transition: all 3s ease-in-out ;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+
+}
+
+//Main
+main {
+    width: 100%;
+    height: calc(100vh - 80px);  //VH perdoret per te mundesuar hapja me perqindje mbrenda ekranit ne pc mobil etj -80px jan te hederit mund te jete edhe pa calc(kur perdoret duhet me hapsir mi bo + ose - etj)
+
+    background-image: url('../image/bgfillim.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    .container {
+        height: calc(100vh - 80px); //i njejt me main per me ardh ne mes komplet prej title....
+        display: flex;
+        justify-content: flex-end; //perdoret end sepse perfundon ku duhet te filloj pjesa tjeter nder
+        align-items: center;
+
+    }
+
+    .intro {
+        width: 60%;
+        height: 50vh;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        span { //display block qe te gjitha spanat me dal rreshtat nen njera tjetren, jo ne nje rresht
+            display: block;
+        }
+        a {  //display block qe te gjitha ne (a) me dal rreshtat nen njera tjetren, jo ne nje rresht
+            display: block;
+            font-size: 1.125rem;
+            line-height: 1.6;
+            margin: 22px 0 0;
+
+        }
+
+
+
+        .title {
+            grid-column: 1/4;
+            margin-bottom: 80px; //pjesa nen title zbret me poshte
+            h3 { 
+                
+    
+            }
+
+            span:nth-child(1) {
+                text-transform: uppercase;
+                letter-spacing: 12px;
+                font-size: 1.875rem;
+                font-weight: 400;
+                margin: 0 auto 0 0;
+            }
+        }
+        .findus {}
+        .hours {}
+        .callus {
+            a {
+             display: inline-block ; //linku mbrenda (a) Freepik mos me dal nen rresht por ne vazhdim te rreshtit
+            margin-top: 10px;
+            text-decoration: none;
+            border-bottom: 1px solid $orange;
+            transition: all .3s ease-in-out;
+
+            &:hover { //kur mausi eshte mbi ndryshon ngjyr 
+                border-bottom: solid $black;
+
+            }
+            }
+            
+        
+    
+        }
+
+    }
+
+}
+
+//kategories
+section.categories {
+    padding: 70px 0px 50px 0px; //du te parat hapsira mbi titullin dhe pjeses lart, dy te fundit hapsira e poshtme mes pjesa posht
+
+    h2 {
+        text-align: center;
+    }
+    .categories-grid {
+        margin-top: 70px; //hapsira nen titullin dhe pjesen e poshtme
+        display: grid;
+        grid-template-columns: repeat(3, 1fr); //rradhitja ne tre kolona ne nje rresht
+        grid-template-rows: repeat(2, 1fr);
+        gap: 30px;
+        
+
+        .category {
+            display: grid;
+            grid-template-columns: 1fr 3fr; //pa presje ndahen per fig, para textit
+                   
+        }
+
+
+        img {
+            height: 55px;
+        }
+        h4 {
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+           
+        }
+
+    }
+
+
+}
+
+//Fresh breads
+.Fresh-breads {
+        padding: 100px 0px;
+
+        background-image: url('../image/bukaboce.jpg');
+        background-repeat: no-repeat;
+        background-position: bottom left; //pozicionim majtas te fotos
+        background-color: $black; //per me mbullu pjesen tjeter qe ka mbet nga foto ne te djathte me te zez
+        background-size: 40%;
+        .container {
+            height: 500px;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            color: aliceblue;
+        }
+        .content {
+            width: 40%;
+            p {
+                margin: 30px 0;
+            }
+            a {
+                color: white;
+            }
+
+  
+        }
+            .btn {
+                color: white;
+                border-color: white;
+                margin-top: 30px; //behet bashk me display nese ska efekt
+                display: inline-block;
+
+                transition: all 1s ease-in-out;//kjo behet sebashku me haver per ndrrim ngjyre kur mausi eshte mbi buton
+                &:hover {
+                    background-color: white;
+                    color: black;
+
+                }
+                
+               
+            }
+
+
+
+
+        
+
+
+
+
+
+}
+
+//Our-breads
+.Our-breads {
+    padding: 70px 0;
+    background-color: rgb(233, 230, 230);
+    
+
+    h2 {
+        margin-bottom: 60px;
+        text-align: center;
+    }
+
+    .our-breads-grig {
+         
+        display: grid;
+        grid-template-columns: repeat(4, 1fr); //rradhitja ne tre kolona ne nje rresht
+        grid-template-rows: repeat(2, 1fr);
+        gap: 25px;
+        text-align: center;// kjo mundet edhe ne ne h3 ose p
+
+        h3 {
+            font-size: 1.125rem;
+            letter-spacing: 2px;
+            font-weight: 700;
+            margin: 20px auto 0;
+
+
+        }
+        p {
+            margin: 20px 0;
+        }
+        
+
+    }
+    p.copyright {
+        text-align: center;
+        margin-top: 30px;
+        
+    }
+
+}
+
+//Delicious-Baking
+.Delicious-Baking {
+    padding: 10px 0;
+    
+    background: #f2f2f2;
+background: linear-gradient(180deg,rgba(242, 242, 242, 1) 63%, rgba(255, 255, 255, 1) 0%);
+    
+    .container {
+        width: 950px;
+        display:  flex;
+        flex-direction: column;
+        align-items: center;
+
+    }
+
+
+    
+//nenklasa e .Delicious-Baking eshte .Delicious-Baking-grid
+//mundet shkurtimisht &-grid pasi teksti paraprak eshte i njejt
+    &-grid {
+        height: 900px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: 1fr 2fr; //rregullimi i fotos dyt qe shkon nga poshte mbi fundin e te pares
+        gap: 40px;
+
+
+        .fc-image {
+            grid-column: 2 / 3;
+            grid-row: 1 / 3;
+
+        }
+       
+
+
+        img {
+            width: 100%;
+            display: block;
+
+        }
+         .sc-image {
+            margin-top: 50px;
+        }
+
+
+
+        
+    }
+    .content {
+        margin-top: 10px;
+        h3 {
+            font-size: 1.875rem;
+            line-height: 1.2;
+
+        }
+        p {
+              font-size: 1.125rem;
+            line-height: 2;
+            margin: 20px 0px 0px 0px;
+            a {
+                text-decoration: none;
+                border-bottom: 1px solid #000;
+                transition: all 3s ease-in-out;
+                &:hover {
+                    border-bottom: 1px solid orange;
+                }
+            }
+            
+           
+
+        }
+        .btn {
+            height: 20px;
+
+            border-color: #000;
+            color: #000;
+            margin: 40px;
+            //margin-top: 20px;
+            display: inline-block;
+            &:hover {
+                color: white;
+                background-color: #000;
+            }
+        }
+     
+    }
+   
+        
+    }
+    //menu
+.menu {
+    
+    padding: 100px 0px;
+    background-image: url(../image/menubg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    
+     .card {
+            padding: 35px 20px;
+        }
+ 
+
+    h2 {
+        color: white;
+        text-align: center;
+        
+    }
+    &-grid {
+        margin-top: 50px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+
+        h3 {
+            font-size: 1.5fr;
+            line-height: 1.2;
+            margin: 20px;
+        }
+        ul {
+            list-style-type: none;
+        }
+        li {
+            
+            font-size: 1.25fr;
+            line-height: 2;
+            &::before {
+                content: '--';
+                margin-right: 10px;
+            }
+
+        }
+    }
+    .copyrights {
+        color: white;
+        text-align: center;
+        margin-top: 60px;
+
+        a {
+            color: white;
+        }
+
+
+    }
+
+} 
+
+//fresh-bread
+.fresh-bread {
+    padding: 80px;
+    //prapa fotos dhe shkrimit ka backgrond foto
+     background-image: url(../image/bgfrshly.jpg);
+        background-size: cover;
+    .container>div {
+        text-align: center;
+    }
+    img {
+        width: 50%;
+        display: block;
+        margin: 0 auto;
+       
+    }
+
+    h3 {
+            font-size: 3rem;
+            
+
+
+        }
+        p {
+              font-size: 1.125rem;
+            line-height: 2;
+            margin: 20px 0px 0px 0px;
+            a {
+                text-decoration: none;
+                border-bottom: 1px solid #000;
+                transition: all 3s ease-in-out;
+                &:hover {
+                    border-bottom: 1px solid orange;
+                }
+            }
+            
+           
+
+        }
+        .btn {
+            height: 20px;
+
+            border-color: #000;
+            color: #000;
+            margin: 40px;
+            //margin-top: 20px;
+            display: inline-block;
+            &:hover {
+                color: white;
+                background-color: #000;
+            }
+        }
+}
+//contact
+.contact {
+    padding: 120px 0px;
+    background-image: url(../image/contaktfot.jpg);
+    background-size: cover;
+    background-position: center center;
+    .container {
+        
+        
+    }
+
+    &-info {
+        width: 500px;
+        text-align: center;
+        color: white;
+        background-color: rgb(26, 26, 26, 0.6);
+        padding: 30px;
+        border-radius: 20px;
+
+        h3 {
+            color: orange;
+            letter-spacing: 1px;
+            font-weight: 700;
+            text-transform: none;
+            font-size: 2.25rem;
+            margin: 0;
+        }
+        address {
+            margin-top: 20px;
+        }
+        p {
+            font-size: 1.125rem;
+            margin-top: 20px;
+
+        }
+        a {
+            color: orange;
+        }
+        p.copyright {
+            a {
+                 color: white;
+
+            }
+           
+        }
+    }
+}
+
+//footer
+
+footer {
+    height: 200px;
+    background-color: #333; // E shtova për vizualizim
+    display: flex;
+    flex-direction: column;
+    justify-content: center; // Kjo rrit lartësinë vizuale duke e qendërizuar përmbajtjen
+
+    .container {
+        text-align: center;
+
+        p {
+            margin-top: 30px;      // Hapësira sipër paragrafit
+            line-height: 1.8;      // Largësia mes rreshtave (vlerë standarde 1.5 - 2)
+            color: red;
+            font-size: 16px;
+        }
+        a {
+            color: aqua;
+        }
+
+        
+    }
+}
+
+
+
+
+
+
+
+
+
+
